@@ -2,79 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A sample step-by-step approach to debugging hard-to-reproduce issues.">
-    <link rel="canonical" href="https://phong-ngvh.dev/resources/other_pages/blog-debugging.html">
-    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="../css/style.css">
-    <title>A practical way to debug hard-to-reproduce issues | John Doe</title>
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="John Doe">
-    <meta property="og:title" content="A practical way to debug hard-to-reproduce issues">
-    <meta property="og:description" content="A sample step-by-step approach to debugging hard-to-reproduce issues.">
-    <meta property="og:url" content="https://phong-ngvh.dev/resources/other_pages/blog-debugging.html">
-    <meta property="og:image" content="https://phong-ngvh.dev/resources/images/feature.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1920">
-    <meta property="og:image:height" content="1080">
-    <meta property="og:image:alt" content="Bubble Marine game artwork from the featured portfolio project">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="A practical way to debug hard-to-reproduce issues">
-    <meta name="twitter:description" content="A sample step-by-step approach to debugging hard-to-reproduce issues.">
-    <meta name="twitter:image" content="https://phong-ngvh.dev/resources/images/feature.png">
-    <meta name="twitter:image:alt" content="Bubble Marine game artwork from the featured portfolio project">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://phong-ngvh.dev/resources/pages/blog-debugging.html">
+    <meta http-equiv="refresh" content="0; url=../pages/blog-debugging.html">
+    <title>Article moved | John Doe</title>
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-    <button class="hamburger-menu" type="button" aria-label="Toggle navigation menu" aria-controls="site-navigation" aria-expanded="false">
-        <span class="hamburger-menu__bar" aria-hidden="true"></span>
-    </button>
-    <nav class="sidebar" id="site-navigation" aria-label="Mobile navigation" aria-hidden="true" inert>
-        <a href="../../index.html#home">Home</a>
-        <a href="../../index.html#about">About</a>
-        <a href="../../index.html#projects">Projects</a>
-        <a href="blogs.html">Blogs</a>
-        <a href="../../index.html#contact">Contact</a>
-    </nav>
-    <nav class="topnav" id="top" aria-label="Primary navigation">
-        <a href="../../index.html#home">John Doe</a>
-        <a href="../../index.html#home">Home</a>
-        <a href="../../index.html#about">About</a>
-        <a href="../../index.html#projects">Projects</a>
-        <a href="blogs.html">Blogs</a>
-        <a href="../../index.html#contact">Contact</a>
-    </nav>
-
-    <main class="section section--page blog-post" id="main-content" tabindex="-1">
-        <a class="blog-back-link" href="blogs.html"><span aria-hidden="true">←</span> All blogs</a>
-        <header class="blog-post__header">
-            <p class="blog-post__meta">Sample post · Engineering · 4 min read</p>
-            <h1 class="text-header page-title">A practical way to debug hard-to-reproduce issues</h1>
-            <p class="blog-post__dek">A calm, repeatable process makes intermittent problems easier to understand than changing several things at once.</p>
-        </header>
-        <article class="blog-content">
-            <p>An intermittent bug can feel random, but it usually depends on conditions that have not been identified yet. The goal of debugging is to discover those conditions and narrow the problem until you can test one explanation at a time.</p>
-
-            <h2>Capture the conditions</h2>
-            <p>Write down what happened, what you expected, and the smallest set of steps that triggered the issue. Note relevant context such as browser or operating-system version, input data, account state, and whether the problem happens every time. A concise report is much more useful than "it broke."</p>
-
-            <h2>Reduce the problem</h2>
-            <p>Remove steps or inputs that are not necessary to reproduce the behavior. If the issue only appears with a large dataset, create the smallest dataset that still causes it. If it depends on timing, record the sequence and add targeted logging around the boundary where things diverge.</p>
-            <p>Change one variable at a time. When several fixes are applied together, the bug may disappear without revealing its cause, making it more likely to return later.</p>
-
-            <h2>Verify the cause, then the fix</h2>
-            <p>Once you have a likely explanation, design a small test that would fail if the explanation is wrong. After fixing the underlying cause, rerun the original reproduction steps and add a regression test when practical. Also check nearby behavior so a correction in one path does not break another.</p>
-            <p>Finish by recording the cause and the evidence that supports the fix. That note can save the next person from repeating the same investigation.</p>
-        </article>
+    <main>
+        <p>This article has moved. <a href="../pages/blog-debugging.html">Continue to the article</a>.</p>
     </main>
-
-    <footer>
-        <div class="footer__content">
-            <p class="text-para text-para--small">Made with <i class="fa-solid fa-heart" aria-hidden="true"></i> <span class="sr-only">love </span>by John Doe</p>
-            <p class="text-para text-para--small">© 2025</p>
-        </div>
-    </footer>
-    <script src="../javascript/my_script.js"></script>
 </body>
 </html>
