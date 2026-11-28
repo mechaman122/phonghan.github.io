@@ -3,195 +3,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of John Doe, a software and game developer, featuring projects, development notes, and contact information.">
+    <link rel="canonical" href="https://phong-ngvh.dev/">
+    <link rel="icon" type="image/svg+xml" href="resources/images/favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="resources/css/style.css">
-    <title>My Porfolio</title>
+    <title>John Doe | Software &amp; Game Developer</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="John Doe">
+    <meta property="og:title" content="John Doe | Software &amp; Game Developer">
+    <meta property="og:description" content="Portfolio of John Doe, a software and game developer, featuring projects, development notes, and contact information.">
+    <meta property="og:url" content="https://phong-ngvh.dev/">
+    <meta property="og:image" content="https://phong-ngvh.dev/resources/images/feature.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image:alt" content="Bubble Marine game artwork, a featured portfolio project">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="John Doe | Software &amp; Game Developer">
+    <meta name="twitter:description" content="Portfolio of John Doe, a software and game developer, featuring projects, development notes, and contact information.">
+    <meta name="twitter:image" content="https://phong-ngvh.dev/resources/images/feature.png">
+    <meta name="twitter:image:alt" content="Bubble Marine game artwork, a featured portfolio project">
 </head>
 <body>
-    <label class="hamburger-menu">
-        <input type="checkbox" aria-label="nani">
-    </label>
-    <aside class="sidebar">
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-        </nav>
-    </aside>
-
-
-    <nav class="topnav" id="top">
-        <a href="">John Doe</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <button class="hamburger-menu" type="button" aria-label="Toggle navigation menu" aria-controls="site-navigation" aria-expanded="false">
+        <span class="hamburger-menu__bar" aria-hidden="true"></span>
+    </button>
+    <nav class="sidebar" id="site-navigation" aria-label="Mobile navigation" aria-hidden="true" inert>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
+        <a href="resources/other_pages/blogs.html">Blogs</a>
+        <a href="#contact">Contact</a>
     </nav>
 
 
-    <div class="section section--home" id="home">
-<div>
-            <img class="img img--circle" src="resources/images/sample-profile.jpg" alt="profile picture">
+    <nav class="topnav" id="top" aria-label="Primary navigation">
+        <a href="#home">John Doe</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="resources/other_pages/blogs.html">Blogs</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <main id="main-content" tabindex="-1">
+    <section class="section section--home" id="home" aria-labelledby="home-title">
+        <div>
+            <img class="img img--circle" src="resources/images/sample-profile.jpg" alt="Portrait of John Doe">
         </div>
         <div>
             <p class="text-para">Hello, I'm</p>
-            <h1 class="text-header">John Doe</h1>
+            <h1 class="text-header" id="home-title">John Doe</h1>
             <p class="text-para">Software - Game Developer</p>
             <div class="container">
-                <button type="button" onclick="downloadCV()">Download CV</button>
-                <button type="button" class="--button-secondary">Contact Me</button>
+                <a class="button-link" href="resources/pdf/cv.pdf" target="_blank" rel="noopener noreferrer">
+                    Download CV <span class="sr-only">(PDF, opens in a new tab)</span>
+                </a>
+                <a class="button-link --button-secondary" href="#contact">Contact Me</a>
             </div>
             <div class="section__social-media">
-                <i class="fa-brands fa-linkedin" onclick="window.open('https\://www.linkedin.com/in/phonghan-ng02/', '_blank')"></i>
-                <i class="fa-brands fa-github" onclick="window.open('https\://github.com/mechaman122', '_blank')"></i>
+                <a class="social-link" href="https://www.linkedin.com/in/phonghan-ng02/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                </a>
+                <a class="social-link" href="https://github.com/mechaman122" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
             </div>
         </div>
-    </div>
+    </section>
 
 
-    
-    <div class="section section--about" id="about">
-        <div class="section__header">
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+        <header class="section__header">
             <p class="text-para">Get to know more</p>
-            <h1 class="text-header">About Me</h1>
-        </div>
+            <h2 class="text-header" id="about-title">About Me</h2>
+        </header>
         <div class="section__content">
             <div class="img-container">
-                <img class="img img--rounded" src="./resources/images/sample-profile-black.jpg" alt="Lorem">
+                <img class="img img--rounded" src="./resources/images/sample-profile-black.jpg" alt="Portrait of John Doe">
             </div>
             <div class="grid grid--about">
                 <div class="grid grid--box">
                     <div class="box">
-                        <i class="fa-solid fa-award"></i>
-                        <p class="text-header text-header--small">Experience</p>
+                        <i class="fa-solid fa-award" aria-hidden="true"></i>
+                        <h3 class="text-header text-header--small">Experience</h3>
                         <p class="text-para text-para--small">6 months+</p>
                         <p class="text-para text-para--small">Self-taught Developer</p>
                     </div>
                     <div class="box">
-                        <i class="fa-solid fa-graduation-cap"></i>
-                        <p class="text-header text-header--small">Education</p>
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        <h3 class="text-header text-header--small">Education</h3>
                         <p class="text-para text-para--small">HCMUT</p>
                         <p class="text-para text-para--small">Bachelor of Computer Science</p>
                     </div>
                 </div>
-                <p class="text-para text-para--small --left">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque sunt libero non dignissimos aut magnam minima, est ipsa autem iure fuga quisquam veniam ducimus nulla voluptatibus ab earum error, quam quo aspernatur odio dolores rerum ad asperiores. Fuga, deserunt adipisci!</p>
+                <p class="text-para text-para--small about-summary">My background is in computer science at HCMUT, and I'm interested in software and game development. I enjoy turning ideas into small, finished experiences and learning through hands-on projects. Update this introduction with what you focus on, the problems you like solving, and the roles or collaborations you're looking for.</p>
             </div>
         </div>
-    </div>
+    </section>
 
-    <div class="section section--projects" id="projects">
-        <div class="section__header">
+    <section class="section section--projects" id="projects" aria-labelledby="projects-title">
+        <header class="section__header">
             <p class="text-para">Browse my recent</p>
-            <h1 class="text-header">Projects</h1>
-        </div>
+            <h2 class="text-header" id="projects-title">Projects</h2>
+        </header>
         <div class="section__content">
-            <div class="grid-container">
-                <div class="grid-container__row">
-                    <div class="grid-container__column">
-                        <article class="card">
-                            <h3 class="card__header">
-                                <span>
-                                    <p class="card__header-main">
-                                        Bubble Marine
-                                    </p>
-                                    <p class="card__header-sub">
-                                        A short endless shooting game made for Global Game Jam VN 2025
-                                    </p>
-                                </span>
-                            </h3>
-                            <div class="card__content">
-                                <p class="text-para--small">A short game I made in 36 hours to showcase my skills of game designing and developing. The game has many features, including gun skins, many fish types, highscore and timer with beautiful hand-drawn pixel art.</p>
-                            </div>
-                            <footer>
-                                <div class="section__social-media section__social-media--left">
-                                    <i class="fa-brands fa-github" onclick="window.open('https\://github.com/mechaman122/game_jam2025', '_blank')"></i>
-                                    <i class="fa-solid fa-globe"onclick="window.open('https\://mechaman122.itch.io/bubble-marine', '_blank')"></i>
-                                </div>
-                            </footer>
-                        </article>
+            <div class="project-grid">
+                <article class="card card--featured">
+                    <div class="card__meta">
+                        <span class="card__eyebrow">Featured project</span>
+                        <span class="card__period">Game jam · 2025</span>
                     </div>
-                    <div class="grid-container__column">
-                        <article class="card">
-                            <h3 class="card__header">
-                                <span>
-                                    <p class="card__header-main">
-                                        Lorem ipsum dolor sit
-                                    </p>
-                                    <p class="card__header-sub">
-                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, beatae?
-                                    </p>
-                                </span>
-                            </h3>
-                            <div class="card__content">
-                                <p class="text-para--small">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Obcaecati culpa sint libero dignissimos officia hic aliquid maiores corporis debitis eos.</p>
-                            </div>
-                            <footer>
-                                <div class="section__social-media section__social-media--left">
-                                    <i class="fa-brands fa-linkedin" onclick="window.open('https\://www.linkedin.com/in/phonghan-ng02/', '_blank')"></i>
-                                    <i class="fa-brands fa-github" onclick="window.open('https\://github.com/mechaman122', '_blank')"></i>
-                                </div>
-                            </footer>
-                        </article>
+                    <div class="card__header">
+                        <h3 class="card__title">Bubble Marine</h3>
+                        <p class="card__subtitle">An endless shooting game made for Global Game Jam VN 2025</p>
                     </div>
-                </div>
-                <div class="grid-container__row">
-                    <div class="grid-container__column">
-                        <article class="card">
-                            <h3 class="card__header">
-                                <span>
-                                    <p class="card__header-main">
-                                        Lorem ipsum dolor sit
-                                    </p>
-                                    <p class="card__header-sub">
-                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, beatae?
-                                    </p>
-                                </span>
-                            </h3>
-                            <div class="card__content">
-                                <p class="text-para--small">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Obcaecati culpa sint libero dignissimos officia hic aliquid maiores corporis debitis eos.</p>
-                            </div>
-                            <footer>
-                                <div class="section__social-media section__social-media--left">
-                                    <i class="fa-brands fa-linkedin" onclick="window.open('https\://www.linkedin.com/in/phonghan-ng02/', '_blank')"></i>
-                                    <i class="fa-brands fa-github" onclick="window.open('https\://github.com/mechaman122', '_blank')"></i>
-                                </div>
-                            </footer>
-                        </article>
+                    <p class="card__description">Built in 36 hours, this arcade game features hand-drawn pixel art, unlockable gun skins, multiple fish types, a high-score system, and a timer.</p>
+                    <ul class="card__tags" aria-label="Project highlights">
+                        <li>Game jam</li>
+                        <li>Arcade</li>
+                        <li>Pixel art</li>
+                    </ul>
+                    <div class="card__actions">
+                        <a class="card__link" href="https://github.com/mechaman122/game_jam2025" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span>Source code</span>
+                        </a>
+                        <a class="card__link card__link--secondary" href="https://mechaman122.itch.io/bubble-marine" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            <span>Play game</span>
+                        </a>
                     </div>
-                    <div class="grid-container__column">
-                        <article class="card">
-                            <h3 class="card__header">
-                                <span>
-                                    <p class="card__header-main">
-                                        Lorem ipsum dolor sit
-                                    </p>
-                                    <p class="card__header-sub">
-                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, beatae?
-                                    </p>
-                                </span>
-                            </h3>
-                            <div class="card__content">
-                                <p class="text-para--small">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Obcaecati culpa sint libero dignissimos officia hic aliquid maiores corporis debitis eos.</p>
-                            </div>
-                            <footer>
-                                <div class="section__social-media section__social-media--left   ">
-                                    <i class="fa-brands fa-linkedin" onclick="window.open('https\://www.linkedin.com/in/phonghan-ng02/', '_blank')"></i>
-                                    <i class="fa-brands fa-github" onclick="window.open('https\://github.com/mechaman122', '_blank')"></i>
-                                </div>
-                            </footer>
-                        </article>
+                </article>
+
+                <article class="card">
+                    <div class="card__meta">
+                        <span class="card__eyebrow card__eyebrow--sample">Sample project</span>
+                        <span class="card__period">Web app</span>
                     </div>
-                </div>                
+                    <div class="card__header">
+                        <h3 class="card__title">Routine</h3>
+                        <p class="card__subtitle">A habit tracker for small, consistent wins</p>
+                    </div>
+                    <p class="card__description">An example concept for planning daily routines, tracking streaks, and reviewing progress. Replace this with the problem you solved, the features you built, and a result or lesson.</p>
+                    <ul class="card__tags" aria-label="Example project topics">
+                        <li>UI / UX</li>
+                        <li>Data</li>
+                        <li>Web app</li>
+                    </ul>
+                    <div class="card__actions">
+                        <span class="card__link card__link--placeholder">Add project links</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__meta">
+                        <span class="card__eyebrow card__eyebrow--sample">Sample project</span>
+                        <span class="card__period">Full-stack</span>
+                    </div>
+                    <div class="card__header">
+                        <h3 class="card__title">Gather</h3>
+                        <p class="card__subtitle">An event planner that keeps everyone in sync</p>
+                    </div>
+                    <p class="card__description">An example app for organizing event details, collecting RSVPs, and sharing updates. Replace this with your architecture, your contribution, and the most interesting technical challenge.</p>
+                    <ul class="card__tags" aria-label="Example project topics">
+                        <li>API</li>
+                        <li>Full-stack</li>
+                        <li>Collaboration</li>
+                    </ul>
+                    <div class="card__actions">
+                        <span class="card__link card__link--placeholder">Add project links</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card__meta">
+                        <span class="card__eyebrow card__eyebrow--sample">Sample project</span>
+                        <span class="card__period">Developer tool</span>
+                    </div>
+                    <div class="card__header">
+                        <h3 class="card__title">LogLens</h3>
+                        <p class="card__subtitle">A small tool for making noisy logs easier to scan</p>
+                    </div>
+                    <p class="card__description">An example utility that groups common errors and generates a concise report from application logs. Replace this with the workflow you improved and how you measured the result.</p>
+                    <ul class="card__tags" aria-label="Example project topics">
+                        <li>Automation</li>
+                        <li>CLI</li>
+                        <li>Developer tools</li>
+                    </ul>
+                    <div class="card__actions">
+                        <span class="card__link card__link--placeholder">Add project links</span>
+                    </div>
+                </article>
             </div>
         </div>
 
-    </div>
+    </section>
+
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+        <header class="section__header">
+            <p class="text-para">Have a question or an idea?</p>
+            <h2 class="text-header" id="contact-title">Contact Me</h2>
+        </header>
+        <p class="contact-intro">Replace these sample details with the best way to reach you, where you're based, and what kinds of opportunities you're open to.</p>
+        <div class="contact-grid">
+            <article class="contact-card">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <h3>Email</h3>
+                <a href="mailto:your.email@example.com">your.email@example.com</a>
+            </article>
+            <article class="contact-card">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <h3>Location</h3>
+                <p>Your city, country</p>
+            </article>
+            <article class="contact-card">
+                <i class="fa-regular fa-compass" aria-hidden="true"></i>
+                <h3>Availability</h3>
+                <p>Add your current availability</p>
+            </article>
+        </div>
+        <div class="section__social-media contact-social">
+            <a class="social-link" href="https://www.linkedin.com/in/phonghan-ng02/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+            <a class="social-link" href="https://github.com/mechaman122" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+        </div>
+    </section>
+    </main>
 
     <footer>
         <div class="footer__content">
-            <p class="text-para text-para--small">Made with <i class="fa-solid fa-heart"></i> by John Doe</p>
+            <p class="text-para text-para--small">Made with <i class="fa-solid fa-heart" aria-hidden="true"></i> <span class="sr-only">love </span>by John Doe</p>
             <p class="text-para text-para--small">© 2025</p>
         </div>
     </footer>
-    <script src="/resources/javascript/my_script.js"></script>
+    <script src="resources/javascript/my_script.js"></script>
 </body>
 </html>
